@@ -5,7 +5,7 @@ import itechLogo from "@/assets/itechlogo.png";
 const getBase64Logo = (): Promise<string> => {
   return new Promise((resolve) => {
     const img = new Image();
-    img.crossOrigin = "Anonymous";
+    img.crossOrigin = "anonymous";
     img.onload = () => {
       const canvas = document.createElement("canvas");
       canvas.width = img.width;
