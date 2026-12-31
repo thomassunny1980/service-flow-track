@@ -28,6 +28,7 @@ export type Database = {
           tenant_id: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           asset_code: string
           company_id: string
@@ -81,6 +82,7 @@ export type Database = {
           tenant_id: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           created_by?: string | null
@@ -125,6 +127,7 @@ export type Database = {
           tenant_id: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           address?: string | null
           contact?: string | null
@@ -181,6 +184,7 @@ export type Database = {
           unit: string | null
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           created_by?: string | null
@@ -234,7 +238,7 @@ export type Database = {
           due_date: string | null
           id: string
           invoice_number: string | null
-          items: Json
+          items: NonNullable<Json>
           notes: string | null
           payment_mode: string | null
           quotation_id: string | null
@@ -246,6 +250,7 @@ export type Database = {
           total_amount: number
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           amount_paid?: number | null
           created_at?: string
@@ -258,7 +263,7 @@ export type Database = {
           due_date?: string | null
           id?: string
           invoice_number?: string | null
-          items?: Json
+          items?: NonNullable<Json>
           notes?: string | null
           payment_mode?: string | null
           quotation_id?: string | null
@@ -282,7 +287,7 @@ export type Database = {
           due_date?: string | null
           id?: string
           invoice_number?: string | null
-          items?: Json
+          items?: NonNullable<Json>
           notes?: string | null
           payment_mode?: string | null
           quotation_id?: string | null
@@ -327,6 +332,7 @@ export type Database = {
           transaction_date: string
           transaction_type: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           credit?: number
@@ -372,18 +378,19 @@ export type Database = {
           active: boolean
           created_at: string
           currency: string
-          features: Json
+          features: NonNullable<Json>
           id: string
           name: string
           price_monthly: number
           sort_order: number
           stripe_price_id: string | null
         }
+        ComputedFields: never
         Insert: {
           active?: boolean
           created_at?: string
           currency?: string
-          features?: Json
+          features?: NonNullable<Json>
           id: string
           name: string
           price_monthly?: number
@@ -394,7 +401,7 @@ export type Database = {
           active?: boolean
           created_at?: string
           currency?: string
-          features?: Json
+          features?: NonNullable<Json>
           id?: string
           name?: string
           price_monthly?: number
@@ -428,6 +435,7 @@ export type Database = {
           tenant_id: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           amount_paid?: number | null
           completed_date?: string | null
@@ -494,6 +502,7 @@ export type Database = {
           id: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           email?: string | null
@@ -517,7 +526,7 @@ export type Database = {
           created_by: string | null
           id: string
           invoice_no: string | null
-          items: Json
+          items: NonNullable<Json>
           notes: string | null
           paid_amount: number
           payment_mode: string | null
@@ -531,13 +540,14 @@ export type Database = {
           vendor_id: string
           vendor_name: string
         }
+        ComputedFields: never
         Insert: {
           balance_amount?: number
           created_at?: string
           created_by?: string | null
           id?: string
           invoice_no?: string | null
-          items?: Json
+          items?: NonNullable<Json>
           notes?: string | null
           paid_amount?: number
           payment_mode?: string | null
@@ -557,7 +567,7 @@ export type Database = {
           created_by?: string | null
           id?: string
           invoice_no?: string | null
-          items?: Json
+          items?: NonNullable<Json>
           notes?: string | null
           paid_amount?: number
           payment_mode?: string | null
@@ -592,7 +602,7 @@ export type Database = {
           customer_name: string
           customer_state: string | null
           id: string
-          items: Json
+          items: NonNullable<Json>
           notes: string | null
           quotation_number: string | null
           status: Database["public"]["Enums"]["quotation_status"]
@@ -605,6 +615,7 @@ export type Database = {
           updated_at: string
           validity_date: string
         }
+        ComputedFields: never
         Insert: {
           advance_paid?: number | null
           created_at?: string
@@ -615,7 +626,7 @@ export type Database = {
           customer_name: string
           customer_state?: string | null
           id?: string
-          items?: Json
+          items?: NonNullable<Json>
           notes?: string | null
           quotation_number?: string | null
           status?: Database["public"]["Enums"]["quotation_status"]
@@ -638,7 +649,7 @@ export type Database = {
           customer_name?: string
           customer_state?: string | null
           id?: string
-          items?: Json
+          items?: NonNullable<Json>
           notes?: string | null
           quotation_number?: string | null
           status?: Database["public"]["Enums"]["quotation_status"]
@@ -670,6 +681,7 @@ export type Database = {
           product_id: string
           tenant_id: string
         }
+        ComputedFields: never
         Insert: {
           content: string
           created_at?: string
@@ -743,6 +755,7 @@ export type Database = {
           updated_at: string
           upi_id: string | null
         }
+        ComputedFields: never
         Insert: {
           auto_reset_invoice_sequence?: boolean | null
           auto_reset_quotation_sequence?: boolean | null
@@ -845,6 +858,7 @@ export type Database = {
           tenant_id: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           cancel_at?: string | null
           created_at?: string
@@ -889,6 +903,7 @@ export type Database = {
           tenant_id: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -929,6 +944,7 @@ export type Database = {
           trial_ends_at: string | null
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           address?: string | null
           contact_email?: string | null
@@ -968,6 +984,7 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -998,6 +1015,7 @@ export type Database = {
           unit: string | null
           updated_at: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string | null
           created_by?: string | null
@@ -1038,6 +1056,7 @@ export type Database = {
           total_paid_to_vendor: number | null
           total_purchases: number | null
         }
+        ComputedFields: never
         Insert: {
           balance?: never
           contact?: string | null
@@ -1064,8 +1083,11 @@ export type Database = {
       }
     }
     Functions: {
-      cleanup_expired_quotations: { Args: never; Returns: undefined }
-      current_tenant_id: { Args: never; Returns: string }
+      cleanup_expired_quotations: {
+        Args: Record<PropertyKey, never>
+        Returns: undefined
+      }
+      current_tenant_id: { Args: Record<PropertyKey, never>; Returns: string }
       generate_next_invoice_number: {
         Args: { p_invoice_date: string }
         Returns: string
@@ -1121,12 +1143,12 @@ export type Tables<
   DefaultSchemaTableNameOrOptions extends
     | keyof (DefaultSchema["Tables"] & DefaultSchema["Views"])
     | { schema: keyof DatabaseWithoutInternals },
-  TableName extends DefaultSchemaTableNameOrOptions extends {
+  TableName extends (DefaultSchemaTableNameOrOptions extends {
     schema: keyof DatabaseWithoutInternals
   }
     ? keyof (DatabaseWithoutInternals[DefaultSchemaTableNameOrOptions["schema"]]["Tables"] &
         DatabaseWithoutInternals[DefaultSchemaTableNameOrOptions["schema"]]["Views"])
-    : never = never,
+    : never) = never,
 > = DefaultSchemaTableNameOrOptions extends {
   schema: keyof DatabaseWithoutInternals
 }
@@ -1150,11 +1172,11 @@ export type TablesInsert<
   DefaultSchemaTableNameOrOptions extends
     | keyof DefaultSchema["Tables"]
     | { schema: keyof DatabaseWithoutInternals },
-  TableName extends DefaultSchemaTableNameOrOptions extends {
+  TableName extends (DefaultSchemaTableNameOrOptions extends {
     schema: keyof DatabaseWithoutInternals
   }
     ? keyof DatabaseWithoutInternals[DefaultSchemaTableNameOrOptions["schema"]]["Tables"]
-    : never = never,
+    : never) = never,
 > = DefaultSchemaTableNameOrOptions extends {
   schema: keyof DatabaseWithoutInternals
 }
@@ -1175,11 +1197,11 @@ export type TablesUpdate<
   DefaultSchemaTableNameOrOptions extends
     | keyof DefaultSchema["Tables"]
     | { schema: keyof DatabaseWithoutInternals },
-  TableName extends DefaultSchemaTableNameOrOptions extends {
+  TableName extends (DefaultSchemaTableNameOrOptions extends {
     schema: keyof DatabaseWithoutInternals
   }
     ? keyof DatabaseWithoutInternals[DefaultSchemaTableNameOrOptions["schema"]]["Tables"]
-    : never = never,
+    : never) = never,
 > = DefaultSchemaTableNameOrOptions extends {
   schema: keyof DatabaseWithoutInternals
 }
@@ -1200,11 +1222,11 @@ export type Enums<
   DefaultSchemaEnumNameOrOptions extends
     | keyof DefaultSchema["Enums"]
     | { schema: keyof DatabaseWithoutInternals },
-  EnumName extends DefaultSchemaEnumNameOrOptions extends {
+  EnumName extends (DefaultSchemaEnumNameOrOptions extends {
     schema: keyof DatabaseWithoutInternals
   }
     ? keyof DatabaseWithoutInternals[DefaultSchemaEnumNameOrOptions["schema"]]["Enums"]
-    : never = never,
+    : never) = never,
 > = DefaultSchemaEnumNameOrOptions extends {
   schema: keyof DatabaseWithoutInternals
 }
@@ -1217,11 +1239,11 @@ export type CompositeTypes<
   PublicCompositeTypeNameOrOptions extends
     | keyof DefaultSchema["CompositeTypes"]
     | { schema: keyof DatabaseWithoutInternals },
-  CompositeTypeName extends PublicCompositeTypeNameOrOptions extends {
+  CompositeTypeName extends (PublicCompositeTypeNameOrOptions extends {
     schema: keyof DatabaseWithoutInternals
   }
     ? keyof DatabaseWithoutInternals[PublicCompositeTypeNameOrOptions["schema"]]["CompositeTypes"]
-    : never = never,
+    : never) = never,
 > = PublicCompositeTypeNameOrOptions extends {
   schema: keyof DatabaseWithoutInternals
 }
